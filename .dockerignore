@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test*/
+
+.dockerignore
+Dockerfile
+docker-compose.yaml
+compose.yaml
+
+.git/
+.gitignore
+.github/
+
+README.md
+LICENSE*
+
